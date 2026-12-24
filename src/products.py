@@ -1,6 +1,6 @@
 from abc import ABC, abstractmethod
 
-from interfaces import ShippableInterface, GiftWrapInterface
+from src.interfaces import ShippableInterface, GiftWrapInterface
 
 class Product(ABC):
 

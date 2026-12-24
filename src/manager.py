@@ -1,5 +1,5 @@
-from interfaces import CalculateTaxesInterface, RegisterInterface, ShippableInterface, GiftWrapInterface
-from products import Product
+from src.interfaces import CalculateTaxesInterface, RegisterInterface, ShippableInterface, GiftWrapInterface
+from src.products import Product
 class OrderManager:
     def __init__(self, taxes: CalculateTaxesInterface, log: RegisterInterface):
         self._taxes = taxes

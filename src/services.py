@@ -1,4 +1,4 @@
-from interfaces import CalculateTaxesInterface, RegisterInterface
+from src.interfaces import CalculateTaxesInterface, RegisterInterface
 
 class EuropeTax(CalculateTaxesInterface):
     def __init__(self):
