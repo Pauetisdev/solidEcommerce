@@ -1,6 +1,6 @@
-from products import Product, PhysicalProduct, DigitalProduct, PerishableProduct
-from services import EuropeTax, WithoutTaxes, RegisterConsole, RegisterMemory
-from manager import OrderManager
+from src.products import Product, PhysicalProduct, DigitalProduct, PerishableProduct
+from src.services import EuropeTax, WithoutTaxes, RegisterConsole, RegisterMemory
+from src.manager import OrderManager
 
 def build_catalog() -> dict[str, Product]:
     gpu = PhysicalProduct("G-001", "Nvidia's GPU", 2600, 5)
